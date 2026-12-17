@@ -1,0 +1,741 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+html {
+    scroll-behavior: smooth; /* Rolagem suave entre as seções */
+}
+
+section {
+    scroll-margin-top: 90px; /* Evita que o menu cubra os títulos */
+}
+
+* {
+    box-sizing: border-box; /* Aplica a todos os elementos */
+}
+
+body {
+    background-color: #D7D7D7;
+    margin: 0; /* Remove a margem padrão do navegador */
+    min-height: 100vh; /* Permite que a página cresça */
+}
+
+.main {
+    width: 100%; /* Ocupa toda a largura disponível */
+    display: flex; /* Ativa corretamente o Flexbox */
+    flex-direction: column; /* Organiza as seções em coluna */
+}
+
+.cabecalho {
+    background-color: black; /* Cor de fundo */
+    padding: 20px; /* Espaçamento interno */
+
+    display: flex; /* Ativa o Flexbox */
+    justify-content: flex-end; /* Alinha o menu à direita */
+    align-items: center; /* Centraliza verticalmente */
+
+    position: sticky; /* Mantém o menu visível na rolagem */
+    top: 0; /* Posiciona no topo da página */
+    z-index: 1000; /* Mantém acima das imagens */
+}
+
+.cabecalho a {
+    font-size: 20px; /* Tamanho dos textos */
+    text-decoration: none; /* Remove o sublinhado */
+    color: white; /* Cor dos links */
+    font-family: "Montserrat", sans-serif;
+}
+
+.cabecalho_link {
+    display: flex; /* Links lado a lado */
+    justify-content: flex-end;
+    gap: clamp(15px, 4vw, 70px); /* Espaçamento flexível */
+}
+
+/* Efeito ao passar o mouse sobre os links */
+.cabecalho a:hover {
+    color: #909090;
+}
+
+/* Esconde o checkbox no computador */
+.menu_checkbox {
+    display: none;
+}
+
+/* Esconde o menu hambúrguer no computador */
+.menu_hamburguer {
+    display: none;
+}
+
+.sessao_inicio {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch; /* Faz os dois blocos terem a mesma altura */
+    min-height: 80vh; /* Altura mínima da seção */
+    padding: 0;
+}
+
+.bloco_inicio_esqd {
+    font-family: "Raleway", sans-serif;
+    font-size: clamp(20px, 2.6vw, 50px);
+    width: 45%; /* Espaço reservado para os textos */
+    padding: 5%;
+}
+
+.imagens_inicio {
+    position: relative;
+    width: 55%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    align-self: stretch; /* Ocupa toda a altura da seção */
+}
+
+.img_fundo {
+    width: 100%; /* Ocupa a largura do container */
+    height: auto; /* Mantém a proporção original */
+    display: block;
+}
+
+.img_autor {
+    position: absolute; /* Sobrepõe a imagem de fundo */
+
+    top: 50%; /* Posiciona no centro vertical */
+    left: 50%; /* Posiciona no centro horizontal */
+
+    transform: translate(-50%, -50%); /* Centraliza a foto */
+
+    width: 55%; /* Tamanho proporcional ao container */
+    max-width: 600px; /* Limita o tamanho máximo */
+
+    aspect-ratio: 1 / 1; /* Mantém a foto quadrada */
+    border-radius: 50%; /* Transforma em círculo */
+
+    object-fit: cover;
+    z-index: 2;
+}
+
+.img_fundo{
+
+    width: 1200px;
+    height: 1000px;
+    margin-top: -247px;
+
+    z-index: 1;
+    
+}
+
+.banner_preto_legenda{
+    background-color: #1D1D1D;
+    color: white;
+    
+    margin: 0;
+    padding: 10px;
+}
+
+.banner_preto_legenda p {
+     font-family: "Open Sans", sans-serif;
+}
+
+.subtitulo_banner_preto{
+    font-family: "Montserrat", sans-serif;
+}
+
+.leia_mais{
+     font-family: "Montserrat", sans-serif;
+}
+
+.bloco_do_meio{
+    font-family: "Open Sans", sans-serif;
+    font-size: 25px;
+    gap: 2000px;
+}
+
+.sessao_meio_1 {
+    width: 100%; /* Ocupa toda a largura disponível */
+    text-align: center;
+    padding: clamp(40px, 8vw, 150px) 6%;
+}
+
+.bloco_do_meio {
+    font-family: "Open Sans", sans-serif;
+    max-width: 1200px; /* Limita a largura do conteúdo */
+    margin: 0 auto; /* Centraliza o bloco */
+    font-size: clamp(16px, 2vw, 25px);
+}
+
+.bloco_do_meio h1 {
+    border: 4px solid #000000;
+    border-radius: 6px;
+    padding: 15px 20px;
+    font-size: clamp(22px, 3vw, 40px);
+    margin: 40px 0 25px;
+}
+
+.bloco_do_meio p {
+    font-size: clamp(16px, 1.8vw, 25px);
+    line-height: 1.8; /* Espaçamento entre as linhas */
+}
+
+.bloco_do_meio img {
+    height: 40px;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.bloco_do_meio h1{
+  
+        border: 4px solid #000000;
+        border-radius: 6px;
+        padding: 6px 12px;
+        border-bottom: solid;
+        
+   
+}
+
+.bloco_portfolio img{
+    height: 405px;
+    width: auto;
+   
+
+}
+
+/* ====================================== */
+/* SEÇÃO HABILIDADES                      */
+/* ====================================== */
+
+.sessao_meio_2 {
+    width: 100%;
+    text-align: center;
+    padding: clamp(40px, 8vw, 150px) 6%;
+}
+
+.bloco_meio_abaixo {
+    font-family: "Open Sans", sans-serif;
+    font-size: clamp(16px, 2vw, 25px);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.habilidades {
+    border: 4px solid #000000;
+    border-radius: 6px;
+    padding: 15px 20px;
+}
+
+.bloco_meio_abaixo h1 {
+    font-size: clamp(22px, 3vw, 40px);
+    margin-top: 50px;
+    margin-bottom: 40px;
+}
+
+
+/* GRUPOS DE IMAGENS */
+
+.imagens_sessao_meio,
+.imagens_sessao_meio_abaixo {
+    display: grid; /* Ativa o CSS Grid */
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    /* Cria quatro colunas de tamanhos iguais */
+
+    gap: clamp(20px, 4vw, 60px);
+
+    justify-items: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+}
+
+
+/* OUTRAS HABILIDADES */
+
+.imagens_sessao_meio_abaixo_outras {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* Permite a quebra de linha */
+    gap: clamp(20px, 6vw, 150px);
+}
+
+
+/* TAMANHO DAS IMAGENS */
+
+.imagens_sessao_meio img,
+.imagens_sessao_meio_abaixo img,
+.imagens_sessao_meio_abaixo_outras img {
+    width: clamp(80px, 12vw, 200px);
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 20px;
+    transition: transform 0.3s;
+}
+
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.imagens_sessao_meio img:hover,
+.imagens_sessao_meio_abaixo img:hover,
+.imagens_sessao_meio_abaixo_outras img:hover {
+    transform: scale(1.08);
+}
+
+
+
+/* ====================================== */
+/* SEÇÃO PORTFÓLIO                        */
+/* ====================================== */
+
+.sessao_portfolio {
+    width: 100%;
+    margin-top: 60px;
+}
+
+.bloco_portfolio {
+    width: 100%;
+}
+
+
+/* BANNER DO PORTFÓLIO */
+
+.sessao_portfolio h1 {
+    font-size: clamp(30px, 5vw, 60px);
+    font-family: "Open Sans", sans-serif;
+    text-align: center;
+
+    color: white;
+    margin: 0;
+
+    padding: clamp(70px, 12vw, 200px) 12px;
+
+    border: 4px solid #000000;
+    border-bottom: none;
+    border-radius: 6px;
+
+    background-image: url(imagens/paisagem.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover; /* Preenche todo o banner */
+}
+
+
+/* MENU DO PORTFÓLIO */
+
+.menu_portfólio {
+    background-color: #1D1D1D;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-wrap: wrap; /* Permite a quebra dos links */
+
+    gap: clamp(15px, 4vw, 50px);
+    padding: clamp(20px, 4vw, 65px);
+
+    font-family: "Montserrat", sans-serif;
+    margin-top: 0;
+}
+
+.menu_portfólio a {
+    color: white;
+    font-size: clamp(13px, 2vw, 30px);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.menu_portfólio a:hover {
+    color: #909090;
+}
+
+
+/* GALERIA DE PROJETOS */
+
+.imagens_portfolio {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 15px;
+    padding: 20px;
+
+    background-color: #1D1D1D;
+}
+
+
+/* IMAGENS DOS PROJETOS */
+
+.bloco_portfolio img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: contain; /* Evita cortar as imagens */
+    background-color: #111111;
+    display: block;
+    transition: transform 0.3s;
+}
+
+.bloco_portfolio img:hover {
+    transform: scale(1.02);
+}
+
+/* ====================================== */
+/* SEÇÃO CONTATO                          */
+/* ====================================== */
+
+.sessao_contato {
+    width: 100%;
+    padding: clamp(40px, 6vw, 100px) 6%;
+}
+
+.bloco_contato {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.bloco_contato h1 {
+    font-size: clamp(25px, 4vw, 50px);
+
+    border: 4px solid #000000;
+    border-radius: 6px;
+
+    padding: 20px clamp(25px, 8vw, 180px);
+
+    font-family: "Montserrat", sans-serif;
+    text-align: center;
+    max-width: 100%;
+}
+
+
+/* CONTAINER DOS CAMPOS */
+
+.entrada_texto_contato {
+    width: 100%;
+    font-size: clamp(16px, 2vw, 25px);
+    font-family: "Montserrat", sans-serif;
+}
+
+
+/* TEXTOS DOS CAMPOS */
+
+.entrada_texto_contato label {
+    display: block; /* Coloca o texto acima do campo */
+    margin-bottom: 10px;
+}
+
+
+/* CAMPOS DE PREENCHIMENTO */
+
+.bloco_contato input {
+    width: 100%; /* Ocupa a largura disponível */
+    max-width: 100%;
+
+    font-size: clamp(16px, 2vw, 22px);
+
+    padding: 15px;
+
+    background-color: transparent;
+
+    border: none;
+    border-left: 4px solid black;
+    border-bottom: 4px solid black;
+
+    font-family: "Montserrat", sans-serif;
+}
+
+
+/* IMAGEM SEPARADORA */
+
+.bloco_contato img {
+    height: 40px;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+
+/* BOTÃO ENVIAR */
+
+.botao_enviar {
+    margin-top: 30px;
+
+    font-size: clamp(16px, 2vw, 25px);
+
+    padding: 15px 40px;
+
+    background-color: transparent;
+    border: 3px solid black;
+
+    cursor: pointer;
+
+    font-family: "Montserrat", sans-serif;
+
+    transition: 0.3s;
+}
+
+.botao_enviar:hover {
+    background-color: black;
+    color: white;
+}
+
+/* ====================================== */
+/* RODAPÉ                                 */
+/* ====================================== */
+
+.rodape {
+    background-color: #1A1A1A;
+    color: white;
+
+    padding: clamp(30px, 5vw, 70px) 5%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+    gap: 25px;
+}
+
+.rodape h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(14px, 2vw, 25px);
+    line-height: 1.6;
+}
+
+
+/* CONTAINER DOS ÍCONES */
+
+.icones_rodape {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: clamp(15px, 3vw, 40px);
+}
+
+
+/* IMAGENS DOS ÍCONES */
+
+.rodape img {
+    width: clamp(30px, 5vw, 65px);
+    height: auto;
+    object-fit: contain;
+
+    transition: transform 0.3s;
+}
+
+.rodape img:hover {
+    transform: scale(1.15);
+}
+
+/* ===================================== */
+/* RESPONSIVIDADE DO MENU                 */
+/* ===================================== */
+
+@media (max-width: 768px) {
+
+    .cabecalho {
+        padding: 15px 20px;
+        justify-content: flex-end;
+    }
+
+    /* Mantém o checkbox invisível,
+       mas acessível pelo teclado */
+    .menu_checkbox {
+        display: block;
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        opacity: 0;
+    }
+
+    /* Exibe o ícone do menu no celular */
+    .menu_hamburguer {
+        display: flex;
+        flex-direction: column; /* Linhas em coluna */
+        gap: 6px; /* Distância entre as linhas */
+        cursor: pointer;
+        padding: 8px;
+    }
+
+    /* Desenha as três linhas do menu */
+    .menu_hamburguer span {
+        width: 30px;
+        height: 3px;
+        background-color: white;
+        border-radius: 3px;
+        transition: 0.3s;
+    }
+
+    /* Indica o foco do teclado */
+    .menu_checkbox:focus-visible + .menu_hamburguer {
+        outline: 2px solid white;
+    }
+
+    /* Esconde o menu inicialmente */
+    .cabecalho_link {
+        display: none;
+        position: absolute;
+        top: 100%; /* Abaixo do cabeçalho */
+        left: 0;
+        width: 100%;
+        background-color: black;
+
+        flex-direction: column; /* Links em coluna */
+        align-items: center;
+        gap: 25px;
+        padding: 30px 15px;
+
+        max-height: 80vh;
+        overflow-y: auto;
+    }
+
+    /* Exibe o menu quando o checkbox é marcado */
+    .menu_checkbox:checked ~ .cabecalho_link {
+        display: flex;
+    }
+
+    /* Ajusta o tamanho dos links */
+    .cabecalho_link a {
+        font-size: 18px;
+    }
+
+    /* Transforma a primeira linha do menu */
+    .menu_checkbox:checked + .menu_hamburguer span:nth-child(1) {
+        transform: translateY(9px) rotate(45deg);
+    }
+
+    /* Esconde a segunda linha */
+    .menu_checkbox:checked + .menu_hamburguer span:nth-child(2) {
+        opacity: 0;
+    }
+
+    /* Transforma a terceira linha do menu */
+    .menu_checkbox:checked + .menu_hamburguer span:nth-child(3) {
+        transform: translateY(-9px) rotate(-45deg);
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* SEÇÃO INICIAL */
+
+    .sessao_inicio {
+        display: flex;
+        flex-direction: column; /* Texto acima da foto */
+        align-items: center;
+        width: 100%;
+        min-height: auto;
+        padding: 0;
+        gap: 0;
+    }
+
+
+    /* BLOCO DE TEXTOS */
+
+    .bloco_inicio_esqd {
+        width: 100%;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .bloco_inicio_esqd h3 {
+        font-size: 24px;
+        margin: 0 0 20px;
+    }
+
+    .bloco_inicio_esqd h1 {
+        font-size: clamp(28px, 7vw, 36px);
+        margin: 0 0 20px;
+    }
+
+    .subtitulo_sessao_inicio {
+        font-size: 18px;
+        line-height: 1.5;
+        margin: 0;
+    }
+
+
+    /* CONTAINER DAS IMAGENS */
+
+    .imagens_inicio {
+        position: relative;
+        width: 100%;
+        height: auto;
+        min-height: 350px;
+
+        display: flex;
+        justify-content: center; /* Centraliza horizontalmente */
+        align-items: center; /* Centraliza verticalmente */
+
+        padding: 50px 20px 30px;
+        overflow: hidden; /* Impede que a foto ultrapasse o bloco */
+    }
+
+
+    /* FUNDO PRETO */
+
+    .img_fundo {
+        display: none; /* Esconde o PNG apenas no celular */
+    }
+
+
+    /* CRIA UM FUNDO PRETO DIAGONAL COM CSS */
+
+    .imagens_inicio::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-color: black;
+
+        clip-path: polygon(
+            0 12%,
+            100% 0,
+            100% 100%,
+            0 100%
+        );
+
+        z-index: 1;
+    }
+
+
+    /* FOTO DO AUTOR */
+
+    .img_autor {
+        position: relative;
+
+        top: auto;
+        left: auto;
+        bottom: auto;
+        right: auto;
+
+        transform: none; /* Remove o posicionamento anterior */
+
+        width: 65%;
+        max-width: 280px;
+        height: auto;
+
+        aspect-ratio: 1 / 1;
+        border-radius: 50%;
+        object-fit: cover;
+
+        margin: 0; /* Remove as margens antigas */
+        z-index: 2;
+    }
+
+
+    /* BANNER PRETO ABAIXO DA FOTO */
+
+    .banner_preto_legenda {
+        margin: 0;
+        padding: 25px 20px;
+    }
+
+}
